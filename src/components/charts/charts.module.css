@@ -1,0 +1,132 @@
+.chartCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.chartTitleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.chartTitle {
+  font-size: 15px;
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+
+.chartTitleRow .chartTitle {
+  margin-bottom: 0;
+}
+
+.tooltip {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  box-shadow: var(--shadow-md);
+  font-size: 13px;
+}
+
+.tooltipLabel {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--color-text);
+}
+
+.tooltipRow {
+  display: flex;
+  gap: 8px;
+  color: var(--color-text-muted);
+}
+
+.tooltipRow strong {
+  color: var(--color-text);
+}
+
+.legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.toggle {
+  display: flex;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.activeToggle,
+.inactiveToggle {
+  padding: 4px 12px;
+  font-size: 12px;
+  border: none;
+  outline: none;
+}
+
+.activeToggle {
+  background: var(--color-primary);
+  color: white;
+}
+
+.inactiveToggle {
+  background: white;
+  color: var(--color-text-muted);
+}
+
+.inactiveToggle:hover {
+  background: var(--color-neutral-light);
+}
+
+.pieStats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.pieStat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.pieStatLabel {
+  flex: 1;
+  color: var(--color-text);
+}
+
+.pieStatValue {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.pieStatPct {
+  color: var(--color-text-muted);
+  font-size: 12px;
+  width: 36px;
+  text-align: right;
+}

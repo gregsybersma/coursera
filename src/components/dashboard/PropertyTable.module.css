@@ -1,0 +1,147 @@
+.container {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.title {
+  font-size: 16px;
+  color: var(--color-text);
+}
+
+.search {
+  padding: 7px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: var(--color-text);
+  outline: none;
+  width: 220px;
+  transition: border-color 0.15s;
+}
+
+.search:focus {
+  border-color: var(--color-primary);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table thead tr {
+  background: var(--color-neutral-light);
+}
+
+.table th {
+  padding: 10px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.row {
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.row:hover {
+  background: var(--color-neutral-light);
+}
+
+.row.expanded {
+  background: var(--color-primary-light);
+}
+
+.table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+.propertyName {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.propertyAddress {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.rent {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.noIncome {
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+.chevron {
+  color: var(--color-text-muted);
+  font-size: 10px;
+  text-align: center;
+}
+
+.empty {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 32px !important;
+}
+
+.detailRow td {
+  padding: 0 !important;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.detail {
+  padding: 16px 20px;
+  background: #f0f7ff;
+}
+
+.detailGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.detailGrid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.detailLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  display: block;
+}
+
+.loss {
+  color: var(--color-danger);
+  font-weight: 600;
+}
